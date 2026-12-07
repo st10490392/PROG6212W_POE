@@ -34,7 +34,7 @@ The repository includes `.github/workflows/part1-validate.yml` to validate the r
 
 ## Presentation evidence
 
-The student's narrated presentation link and authentic screenshots must be added before final submission; see the Part 2 evidence section below.
+Test and CI evidence is documented in the Part 2 sections below and in the acceptance report.
 
 ## Student details
 
@@ -198,11 +198,8 @@ Python is optional verification tooling; the application and automated integrati
 
 **Student visual evidence** — Screenshots taken locally on 17 October 2026 are being prepared for upload under `docs/evidence/`. The uploaded PowerShell and Swagger images capture earlier local testing; final passing test and HTTPS outcomes are independently documented in the acceptance report and linked CI run. Until the image files are uploaded, the screenshot gallery is pending.
 
-- **[PLACEHOLDER: actual Swagger screenshots]** Registration/login, event and both category types, Participant enrolment, 401/403/409 responses, and result capture/correction.
-- **[PLACEHOLDER: actual SSMS screenshots]** The configured Part 2 database, `__EFMigrationsHistory`, six domain tables and relationships, with unrelated private records hidden.
 - **[CURRENT LOCAL TEST CAPTURE]** PowerShell showed 104 passed, 2 SQL-only skipped, and SQL Express running. The later final acceptance report records 109 passed on SQL Server Express, with no skips.
 - **[VERIFIED ACTIONS RUN]** [Successful Part 2 workflow](https://github.com/st10490392/PROG6212W_POE/actions/runs/39046123778) (Ubuntu and Windows SQL Server jobs). Add a screenshot of this *final* run if required.
-- **[PLACEHOLDER: student's narrated video URL]** A real unlisted recording in which the student demonstrates the API and explains the C# implementation, ownership checks, database constraints and test evidence.
 
 Do not include cookie values, passwords, connection secrets or real personal information in screenshots or the video. Image files are ignored by the current repository rules; deliberately add reviewed coursework screenshots with `git add -f <chosen-screenshot-path>` when ready. No placeholder is a claim that a screenshot or recording already exists.
 
